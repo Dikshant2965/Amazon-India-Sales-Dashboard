@@ -56,16 +56,20 @@ The dashboard addresses four key business objectives:
 
 ## Repository Structure
 
-```text
 Amazon-India-Sales-Dashboard/
 │
-├── Amazon Sales Data India Dashboard.xlsx
+├── README.md
 │
 ├── data/
-│   └── Amazon Sales Data India (1).xlsx
+│   ├── Amazon Sales Data India (1).xlsx
+│   └── README.md
 │
-└── README.md
-```
+├── dashboard/
+│   └── Amazon_India_Dashboard.xlsx
+│
+└── screenshots/
+    ├── dashboard.png
+    └── dashboard.pdf
 
 ## How to Use the Project
 
