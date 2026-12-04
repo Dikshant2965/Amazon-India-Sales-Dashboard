@@ -46,6 +46,12 @@ The dashboard addresses four key business objectives:
 - Multiple charts for business performance analysis
 - Combined filtering across dashboard visualizations
 
+## Dashboard Preview
+
+![Amazon India Sales Dashboard](screenshots/dashboard.png)
+
+[View Dashboard PDF](screenshots/dashboard.pdf)
+
 ## Tools & Technologies
 
 - Microsoft Excel / WPS Office
@@ -56,21 +62,18 @@ The dashboard addresses four key business objectives:
 
 ## Repository Structure
 
+```text
 Amazon-India-Sales-Dashboard/
-│
 ├── README.md
-│
 ├── data/
 │   ├── Amazon Sales Data India (1).xlsx
 │   └── README.md
-│
 ├── dashboard/
 │   └── Amazon_India_Dashboard.xlsx
-│
 └── screenshots/
     ├── dashboard.png
     └── dashboard.pdf
-
+```
 ## How to Use the Project
 
 1. Open the dashboard workbook from the repository.
@@ -83,4 +86,4 @@ Amazon-India-Sales-Dashboard/
 
 ## Project Deliverable
 
-The primary deliverable is the interactive Amazon India Sales Dashboard workbook, supported by the original dataset and objective-wise analysis.
+The primary deliverable is the interactive Amazon India Sales Dashboard workbook, supported by the original dataset, dashboard screenshot, PDF export, and objective-wise analysis.
