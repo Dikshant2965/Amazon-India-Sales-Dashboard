@@ -2,73 +2,81 @@
 
 ## Project Overview
 
-This project focuses on building a simple, easy-to-understand management
-dashboard for Amazon India sales data. The dashboard is intended to help
-business stakeholders review sales, profit, products, orders, payment
-methods, fulfilment, and geographic performance in one place.
+An interactive sales analytics dashboard built using Amazon India sales data as part of the **Sapphire IQ Business Analytics Program**.
 
-The project was completed as part of the **Sapphire IQ Data
-Analytics** program.
+The project helps analyze business performance across sales, profit, products, order status, payment methods, fulfilment methods, and geographic regions.
 
 ## Business Objectives
 
-The dashboard is organized around four business objectives:
+The dashboard addresses four key business objectives:
 
 ### 1. Overall Sales & Profit Performance
-
--   Total sales
--   Total profit
--   Total orders
--   Total units sold
--   Average Order Value (AOV)
--   Profit margin
--   Overall business performance indicators
+- Total Sales
+- Total Profit
+- Total Orders
+- Total Units Sold
+- Average Order Value (AOV)
+- Profit Margin
+- Overall sales and profit performance
 
 ### 2. Category & Product Performance
-
--   Category-wise sales
--   Category-wise profit
--   Category-wise units sold
--   Top 10 products by sales
+- Category-wise Sales
+- Category-wise Profit
+- Category-wise Units Sold
+- Top 10 Products by Sales
 
 ### 3. Order Status & Revenue Loss
-
--   Delivered, shipped, returned, and cancelled orders
--   Return rate
--   Cancellation rate
--   Category-wise returns and cancellations
+- Delivered, Shipped, Returned, and Cancelled Orders
+- Return Rate
+- Cancellation Rate
+- Category-wise Returns and Cancellations
 
 ### 4. Payment, Fulfilment & Geographic Performance
+- Sales and Profit by Payment Method
+- Sales and Profit by Fulfilment Method
+- State-wise Sales
+- State-wise Profit
+- State-wise Orders
 
--   Sales and profit by payment method
--   Sales and profit by fulfilment method
--   State-wise sales
--   State-wise profit
--   State-wise orders
+## Dashboard Features
 
-## Tools Used
+- Interactive KPI cards
+- PivotTable-based analysis
+- Interactive slicers for Category, Payment Method, Fulfilment, Order Status, and State
+- Multiple charts for business performance analysis
+- Combined filtering across dashboard visualizations
 
--   Microsoft Excel
--   PivotTables
--   Charts and dashboard visualizations
+## Tools & Technologies
 
-## Repository Contents
+- Microsoft Excel / WPS Office
+- PivotTables
+- PivotCharts
+- Slicers
+- Data Analysis and Visualization
 
--   `Amazon Sales Data India Dashboard.xlsx` --- Excel workbook
-    containing the sales data, objective-wise analysis, PivotTables,
-    charts, and dashboard.
+## Repository Structure
 
-## How to View the Project
+```text
+Amazon-India-Sales-Dashboard/
+│
+├── Amazon Sales Data India Dashboard.xlsx
+│
+├── data/
+│   └── Amazon Sales Data India (1).xlsx
+│
+└── README.md
+```
 
-1.  Open the Excel workbook from this repository.
-2.  Download it if you want to interact with the workbook in Microsoft
-    Excel.
-3.  Open the `Dashboard` worksheet to view the dashboard.
-4.  Review the objective-wise worksheets for supporting analysis.
+## How to Use the Project
+
+1. Open the dashboard workbook from the repository.
+2. Open the `Dashboard` worksheet.
+3. Use the slicers to filter the dashboard by category, payment method, fulfilment, order status, and state.
+4. Observe how the KPI cards and charts respond to the selected filters.
+5. Explore the objective-wise worksheets for detailed supporting analysis.
+
+**Note:** For the best interactive experience, open the workbook in a compatible desktop spreadsheet application with PivotTable and slicer support.
 
 ## Project Deliverable
 
-The main deliverable is the Excel-based Amazon India Sales Dashboard.
-
-------------------------------------------------------------------------
-
+The primary deliverable is the interactive Amazon India Sales Dashboard workbook, supported by the original dataset and objective-wise analysis.
